@@ -27,7 +27,8 @@ This repository contains the core AuraWriter experience, giving you everything y
 
 ---
 
-[![Launch Live Demo](https://badgen.net)](https://mkireland.github.io/AuraWriter/AuraWriterLite.html)
+👉 **[Launch Live Demo (Try AuraWriter Lite in Your Browser)](https://mkireland.github.io/AuraWriter/AuraWriterLite.html)**
+
 
 ---
 
