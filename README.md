@@ -1,15 +1,11 @@
 ![Logo](aurawriter_logo_dark.png) 
-# AuraWriter
 
-AuraWriter is a fast, entirely client-side web application designed to help you outline novels, manage beat sheets, and structure your creative writing. It runs entirely in your browser with zero backend requirements—meaning your ideas stay completely private and local to your machine.
-
----
 
 # AuraWriter — Local-First Novel Outliner & Writing Studio
 **AuraWriter** is a browser-based, offline-ready novel outliner built for fiction writers 
 who want structured plotting tools without monthly subscriptions or cloud data 
-collection.
-- **Website & Downloads:** https://mki-enterprises.brizy.site/aurawriter
+collection. 
+- **Website:** https://mki-enterprises.brizy.site/aurawriter
 - **100% Local & Private:** Runs directly in your browser with zero backend servers. Your 
 manuscripts and worldbuilding notes never leave your machine.
 
