@@ -15,7 +15,7 @@ This repository contains the core AuraWriter experience, giving you everything y
 * **The 27 Chapter Method:** Built-in structural templates to guide your pacing and plot points.
 * **Zero Installation:** Runs as a single HTML file.
 
-👉 *(You can download the `index.html` file from this repository to run it entirely offline!)*
+👉 *(You can download the `AuraWriterLite.html` file from this repository to run it entirely offline!)*
 1. You can click on the code button and download the zip file.
 2. Or you can double click on the file and then click the download button.
 ---
@@ -46,7 +46,7 @@ Ready to build a complete story bible? **AuraWriter Pro** is the ultimate offlin
 ## 🚀 How to Run the App Offline
 Because AuraWriter is built as a single, standalone HTML file, you can run it perfectly offline on any device (Windows, Mac, Linux, or ChromeOS).
 
-1. Download the `index.html` file from this repository (or your downloaded Pro version from Gumroad).
+1. Download the `AuraWriterLite.html` file from this repository (or your downloaded Pro version from Gumroad).
 2. Double-click the file.
 3. It will open instantly in your default web browser (Chrome, Safari, Edge, etc.) without needing an internet connection.
 
