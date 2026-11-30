@@ -5,6 +5,16 @@ AuraWriter is a fast, entirely client-side web application designed to help you 
 
 ---
 
+# AuraWriter — Local-First Novel Outliner & Writing Studio
+**AuraWriter** is a browser-based, offline-ready novel outliner built for fiction writers 
+who want structured plotting tools without monthly subscriptions or cloud data 
+collection.
+- **Website & Downloads:** https://mki-enterprises.brizy.site/aurawriter
+- **100% Local & Private:** Runs directly in your browser with zero backend servers. Your 
+manuscripts and worldbuilding notes never leave your machine.
+
+---
+
 ## 🌟 Two Ways to Use AuraWriter
 
 ### 1. AuraWriter Lite (Free)
@@ -54,6 +64,8 @@ Ready to build a complete story bible? **AuraWriter Pro** is the ultimate offlin
 | **Side-by-Side Split-Screen Scene Reference** | — | Yes |
 | **Custom Reusable Outline Templates** | — | Yes |
 | **Color-Coded Scene Status Tags** | — | Yes |
+
+---
 
 ## 🚀 How to Run the App Offline
 Because AuraWriter is built as a single, standalone HTML file, you can run it perfectly offline on any device (Windows, Mac, Linux, or ChromeOS).
