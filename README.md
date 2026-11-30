@@ -27,7 +27,9 @@ This repository contains the core AuraWriter experience, giving you everything y
 
 ---
 
-[![Launch Live Demo](https://shields.io)](https://github.io)
+<a href="https://github.io">
+  <img src="https://shields.io" alt="Launch Live Demo">
+</a>
 
 ---
 
