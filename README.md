@@ -27,7 +27,7 @@ This repository contains the core AuraWriter experience, giving you everything y
 
 ---
 
-[![Launch Live Demo](https://shields.io🚀_Launch_Live_Demo-Try_in_Browser-2ea44f?style=for-the-badge)](https://github.io)
+[![Launch Live Demo](https://shields.io🚀_Launch_Live_Demo-Try_in_Browser-2ea44f?style=for-the-badge)](https://github.io/mkireland/aurawriter)
 
 ---
 
