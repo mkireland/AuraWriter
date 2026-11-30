@@ -27,7 +27,7 @@ This repository contains the core AuraWriter experience, giving you everything y
 
 ---
 
-<a href="https://github.io">
+<a href="mkireland.github.io/AuraWriter/AuraWriterLite.html">
   <img src="mkireland.github.io/AuraWriter/AuraWriterLite.html" alt="Launch Live Demo">
 </a>
 
