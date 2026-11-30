@@ -24,6 +24,9 @@ This repository contains the core AuraWriter experience, giving you everything y
 👉 *(You can download the `AuraWriterLite.html` file from this repository to run it entirely offline!)*
 1. You can click on the code button and download the zip file.
 2. Or you can double click on the file and then click the download button.
+
+[![Launch Live Demo](https://shields.io🚀_Launch_Live_Demo-Try_in_Browser-2ea44f?style=for-the-badge)](https://github.io)
+
 ---
 
 ### 2. AuraWriter Pro (Premium)
