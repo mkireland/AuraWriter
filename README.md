@@ -43,6 +43,18 @@ Ready to build a complete story bible? **AuraWriter Pro** is the ultimate offlin
 
 ---
 
+## Lite (Free) vs. Pro ($29.99 One-Time)
+| Feature | AuraWriter Lite (Free) | AuraWriter Pro ($29.99 One-Time) |
+| :--- | :---: | :---: |
+| **27-Chapter Method Outline Tree** | Yes | Yes |
+| **Character, Location, Item & Lore Cards** | Yes | Yes |
+| **Live Word Count & Reading Time Goals** | Yes | Yes |
+| **Local Auto-Save & JSON Backup Export** | Yes | Yes |
+| **Save the Cat!, Hero's Journey & 3-Act Templates** | — | Yes |
+| **Side-by-Side Split-Screen Scene Reference** | — | Yes |
+| **Custom Reusable Outline Templates** | — | Yes |
+| **Color-Coded Scene Status Tags** | — | Yes |
+
 ## 🚀 How to Run the App Offline
 Because AuraWriter is built as a single, standalone HTML file, you can run it perfectly offline on any device (Windows, Mac, Linux, or ChromeOS).
 
